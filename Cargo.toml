@@ -1,0 +1,19 @@
+[package]
+name = "acme-cloudflare-dns"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+aws-lc-rs = { version = "1.8.0" }
+rustls = { version = "0.23", default-features = false, features = ["aws-lc-rs"] }
+rcgen = { version = "0.14.2", default-features = false, features = ["aws_lc_rs", "pem"] }
+instant-acme = { git = "https://github.com/djc/instant-acme.git" }
+argh = "0.1.10"
+hickory-resolver = "0.24"
+reqwest = { version = "0.11", features = ["json"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1.40"
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt", "ansi", "env-filter", "time", "tracing-log"] }
