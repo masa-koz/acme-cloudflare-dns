@@ -36,7 +36,7 @@ async fn main() -> anyhow::Result<()> {
         .init();
     let cmd_opts: CmdOptions = argh::from_env();
 
-    let api_token = "cfut_cAwmeEMpsJmZQn5pAd0kkTaWbfOOLvH3xA3kEkJS3b6ea0c4";
+    let api_token = "";
     let zone_id = "7881f6525212eef2d155926741713f05";
 
     let (provider, rustls_crypto_provider) = (
